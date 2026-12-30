@@ -1,15 +1,138 @@
+# ==================================================
+# MONOLITH — ROOT GITIGNORE
+# ==================================================
+
+# --------------------------------------------------
+# Gradle
+# --------------------------------------------------
+.gradle/
+**/build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# --------------------------------------------------
+# Android Studio / IntelliJ IDEA
+# --------------------------------------------------
+.idea/
 *.iml
-.gradle
-/local.properties
-/.idea/caches
-/.idea/libraries
-/.idea/modules.xml
-/.idea/workspace.xml
-/.idea/navEditor.xml
-/.idea/assetWizardSettings.xml
-.DS_Store
-/build
-/captures
-.externalNativeBuild
-.cxx
+*.ipr
+*.iws
+
+# --------------------------------------------------
+# Command Code — exclude entire agent workspace
+# --------------------------------------------------
+.commandcode/
+
+# --------------------------------------------------
+# Kotlin generated files
+# --------------------------------------------------
+.kotlin/
+.kotlin-build/
+
+# --------------------------------------------------
+# Local machine configuration
+# --------------------------------------------------
 local.properties
+secrets.properties
+.env
+.env.*
+!.env.example
+
+# --------------------------------------------------
+# Android generated files
+# --------------------------------------------------
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# --------------------------------------------------
+# Signing keys and certificates
+# --------------------------------------------------
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+
+# --------------------------------------------------
+# Local databases and database journals
+# --------------------------------------------------
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# --------------------------------------------------
+# Local backups and exports
+# --------------------------------------------------
+*.backup
+*.bak
+*.dump
+
+# --------------------------------------------------
+# Operating system files
+# --------------------------------------------------
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+Thumbs.db:encryptable
+Desktop.ini
+$RECYCLE.BIN/
+
+# --------------------------------------------------
+# Logs and temporary files
+# --------------------------------------------------
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+*.orig
+*.old
+
+# --------------------------------------------------
+# Editors
+# --------------------------------------------------
+.vscode/
+*.code-workspace
+
+# --------------------------------------------------
+# Local Stitch design references
+# --------------------------------------------------
+/design-reference/
+
+# --------------------------------------------------
+# QA recordings
+# --------------------------------------------------
+*.webm
+*.mp4
+*.mov
+*.mkv
+
+# --------------------------------------------------
+# Python tooling (if used for local scripts)
+# --------------------------------------------------
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# --------------------------------------------------
+# Node tooling (if used for local tooling)
+# --------------------------------------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# --------------------------------------------------
+# Miscellaneous
+# --------------------------------------------------
+.DS_Store
+*.class
